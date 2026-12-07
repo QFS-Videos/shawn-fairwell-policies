@@ -4,9 +4,9 @@ title: Privacy Policy
 
 # Shawn Fairwell — Privacy Policy
 
-**Effective date** — [Effective date — complete before publication]
+**Effective date** — December 6, 2026 (proposed; live pilot pending final review)
 
-**Operator and privacy contact** — [Operator/project identity and monitored contact — complete before publication]
+**Operator and privacy contact** — Shawn Fairwell Project — operated by Strat. Contact: [contest@failed-successfully.com](mailto:contest@failed-successfully.com).
 
 Shawn Fairwell is a fictional AI character for an invite-only Discord pilot. The operator hosts the bot and its memory database on a Mac. The app uses your Discord account ID to match the allowlist and record your eligibility confirmation, consent version, and approval. The pilot requests confirmation that you meet the applicable requirements. Keep birthdates, ages, identity documents, addresses, contact details, and sensitive or third-party information out of the conversation.
 
