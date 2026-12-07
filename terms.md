@@ -4,7 +4,7 @@ title: Pilot Terms of Service
 
 # Shawn Fairwell — Pilot Terms of Service
 
-**Effective date** — December 6, 2026 (proposed; live pilot pending final review)
+**Effective date** — December 6, 2026
 
 **Operator and notice contact** — Shawn Fairwell Project — operated by Strat. Contact: [contest@failed-successfully.com](mailto:contest@failed-successfully.com).
 
