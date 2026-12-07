@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Shawn Fairwell — Privacy Policy
 
-**Effective date** — December 6, 2026 (proposed; live pilot pending final review)
+**Effective date** — December 6, 2026
 
 **Operator and privacy contact** — Shawn Fairwell Project — operated by Strat. Contact: [contest@failed-successfully.com](mailto:contest@failed-successfully.com).
 
