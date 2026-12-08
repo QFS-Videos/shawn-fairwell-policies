@@ -18,6 +18,15 @@ The operator rehearsal uses an offline mock and invented messages. In the live p
 
 In a DM, send `!shawn memory` to view your saved notes, `!shawn correct ID TEXT` to correct an editable note, or `!shawn forget ID` to delete a note or an imported copy. Contact the operator to request correction to a reviewed archive excerpt or access to, correction of, or deletion of other pilot-held data. Send `!shawn leave` to withdraw and delete your pilot-held notes and conversation context. Withdrawal clears affected shared history and memories. Manage Discord-hosted posts directly in Discord.
 
+Add to the published privacy notice where it describes the private shared room:
+
+When occasional replies are enabled in the approved private shawn-chat room, Shawn can read ordinary messages from enrolled participants without an @mention. He checks locally for open invitations to contribute. Only selected messages and eligible room context may be sent to Private Venice when operator routing is enabled. Skipped messages are not kept in Shawn’s chat history. DM memories and histories remain separate from the room.
+
+Add to the published terms where they describe shared-room participation:
+
+The shared-room notice covers occasional replies to open invitations in the private shawn-chat channel, including messages with no @mention. Participants confirm this expanded processing individually before the mode is enabled.
+
+
 ## Pilot terms draft
 
 **Effective date** — [date]
