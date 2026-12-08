@@ -4,11 +4,15 @@ title: Pilot Terms of Service
 
 # Shawn Fairwell — Pilot Terms of Service
 
-**Effective date** — December 7, 2026
+**Effective on publication.** Automatic memory under this revision applies after you confirm the updated notice in Discord.
 
 **Operator and notice contact** — Shawn Fairwell Project — operated by Strat. Contact: [contest@failed-successfully.com](mailto:contest@failed-successfully.com).
 
-Access is by invitation and the operator’s approval. You confirm from your own allowlisted Discord account that you are 18 or older and meet applicable Discord, Venice, and local eligibility requirements. Follow Discord’s terms, the pilot privacy notice, and the applicable [Venice terms](https://venice.ai/legal/tos), including its prohibited conduct. Keep conversations age-appropriate. Only submit material you can share for the stated use. Respect other participants’ privacy. By confirming the live bot’s notice, you expressly direct the processing described in the [Privacy Policy](privacy.html). This includes reading ordinary messages and joining without mentions in the approved private #shawn-chat channel, using relevant room context and approved shared memories, and sending selected content from the appropriate scope to Private Venice for inference and necessary verification when routing is enabled. Approved shared memories and room context can inform Shawn’s fictional development. Your private DM history and memory remain separate from the room. Other server channels are outside this pilot.
+Access is by invitation and the operator’s approval. Confirm from your own allowlisted Discord account that you are 18 or older and meet applicable Discord, Venice, and local eligibility requirements. Keep conversations age-appropriate, respect others’ privacy, and submit only material you can share for the stated use.
+
+By confirming the revised notice in Discord, you accept these terms and expressly direct the processing described in the [Privacy Policy](privacy.html). It covers your private DMs and the approved private **#shawn-chat** channel. In the room, Shawn may read ordinary messages, follow conversations, and join without a mention. When operator-managed routing is enabled, selected messages, relevant context, eligible memories, and any necessary draft reply and evidence may be sent to Private Venice for inference and verification.
+
+The pilot may automatically keep selected nonsensitive conversation memories in their original DM or room scope. You can turn automatic saving off and view, correct, or delete notes as described in the privacy policy. Archive imports and transfers into shared memory still require separate approval. Conversation can inform Shawn’s fictional character development within its scope. His fictional daily-life calendar uses Northern California time and no participant data.
 
 Shawn is an AI character. Its replies may contain errors and are for conversation and entertainment. The bot can be unavailable or pause if it reaches its budget. Contact the operator for problems, safety concerns and deletion requests. Withdraw any time via `!shawn leave`.
 
