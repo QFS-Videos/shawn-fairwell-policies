@@ -14,6 +14,8 @@ By confirming the revised notice in Discord, you accept these terms and expressl
 
 The pilot may automatically keep selected nonsensitive conversation memories in their original DM or room scope. You can turn automatic saving off and view, correct, or delete notes as described in the privacy policy. Archive imports and transfers into shared memory still require separate approval. Conversation can inform Shawn’s fictional character development within its scope. His fictional daily-life calendar uses Northern California time and no participant data.
 
+If optional sharing between DMs is offered, you can consent to it separately. Both accounts must opt in. As a source owner you approve the exact nonsensitive note and its named recipient before Shawn can reference it in that DM. You can revoke access as described in the privacy policy. Your existing enrollment and text processing continue if you leave optional sharing off. Voice and image processing are outside this text release.
+
 Shawn is an AI character. Its replies may contain errors and are for conversation and entertainment. The bot can be unavailable or pause if it reaches its budget. Contact the operator for problems, safety concerns and deletion requests. Withdraw any time via `!shawn leave`.
 
 ## Acceptable use and service limitations

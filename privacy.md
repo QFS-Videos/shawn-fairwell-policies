@@ -22,6 +22,14 @@ With automatic memory enabled, Shawn may keep selected nonsensitive notes about 
 
 Conversation may shape Shawn’s fictional interests, opinions, habits, and rapport within that conversation’s scope. His shared fictional daily life uses Northern California time for the date, season, holidays, and ongoing imagined activities. That calendar contains no participant data. The pilot does not train models on Discord messages or use automatic memory to build psychological profiles or retain inferred sensitive traits, medical information, school details, or private third-party information.
 
+## Optional sharing between DMs
+
+If the operator offers optional text sharing, you can choose to enable it from your own authorized Discord account. Read the optional disclosure with `!shawn social` and confirm using the command shown. This permission is separate from enrollment and existing DM and room consent.
+
+You can authorize the exact wording of a short, nonsensitive hobby or creative note for one participant’s DM. That person must also have opted in. Shawn can use the excerpt only when relevant to that DM and may send it to the configured Private Venice route for inference or necessary verification. The app may identify the excerpt as individually authorized. The other participant receives no access to your underlying private chats, notes, account details, or transcripts. A personal disclosure, sensitive trait, health or family matter, or private third-party detail is outside optional sharing. Shared-room transfers require the existing room approvals.
+
+The source note stays in your DM. The app keeps the grant and stops future use when you revoke it, turn off sharing, withdraw, delete or correct the note, or when the relevant account is no longer authorized. It omits an exchange that uses a revocable excerpt from the recipient’s local conversation history. Delivered Discord posts and copies people make outside Shawn remain subject to Discord’s controls. Use `!shawn social-list` to see outgoing grants, `!shawn social-revoke ID` to revoke a note, or `!shawn social-off` to withdraw the optional permission.
+
 ## Retention and your choices
 
 Recent conversation context expires after seven days by default. Automatic notes, explicitly saved notes, approved shared notes, and approved imports follow the pilot’s long-term retention settings. By default, they remain until removed or the pilot ends, subject to disclosed setting changes and applicable requirements. Access records are kept as needed to administer enrollment. Cost records contain request metadata such as model, token counts, timing, and spend. They omit conversation text. Deleting an automatic note can leave a local fingerprint of the removed text to prevent an exact duplicate from being saved again. The fingerprint is cleared when the participant withdraws.
@@ -40,6 +48,6 @@ Use these commands in your private DM with Shawn:
 
 You can also ask Shawn in ordinary language to remember or forget a specific topic in the current conversation. Disabling automatic memory stops new automatic saves in your DM and pauses new automatic saves in the room while any participant has opted out. Existing notes remain available for review or deletion. Withdrawal also clears affected shared history and memories. Manage Discord-hosted posts separately in Discord. Contact the operator to request access, correction, or deletion of other pilot-held data, including a correction to a reviewed archive excerpt.
 
-The updated processing scope needs one confirmation from your existing Discord account. Future adjustments to conversational timing, frequency, personality, initiative, or which eligible context Shawn selects within the disclosed scope do not require another confirmation. Material changes outside that scope require fresh consent.
+For existing text functionality, the accepted processing scope stays in place. Optional sharing needs one separate confirmation from your existing account. Future adjustments to conversational timing, frequency, personality, initiative, or which eligible context Shawn selects within the disclosed scope do not require another confirmation. Material changes outside that scope require fresh consent. Equivalent model or hosting changes within the same disclosed purposes, audiences and protections may use the current scope. Voice and image processing are inactive. Any future use will be described before activation, with separate choices where the processing is new.
 
 [Terms of Service](terms.html) · [Back to home](index.html)
