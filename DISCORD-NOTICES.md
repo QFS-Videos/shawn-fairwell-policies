@@ -1,5 +1,17 @@
 # Shawn Fairwell Discord pilot notices
 
+## Current notice supplement — December 10, 2026
+
+This supplement supersedes the historical operator-review drafts below where they conflict. The current public [Privacy Policy](https://qfs-videos.github.io/shawn-fairwell-policies/privacy.html) and [Terms](https://qfs-videos.github.io/shawn-fairwell-policies/terms.html) describe the proposed standing creative collaboration scope. This supplement does not itself activate the feature or expand prior consent.
+
+**Operator and contact:** Shawn Fairwell Project, operated by Strat — contest@failed-successfully.com.
+
+**Standing creative collaboration disclosure:** When enabled for participants who have authorized this scope, Shawn may automatically archive clearly collaborative creative works, including complete lyrics and drafts, revisions, project updates and feedback, maintain version history and attribution, and retrieve them for relevant creative discussions. Eligible new creative contributions are shared by default within the approved invite-only adult community, across authorized DMs and #shawn-chat. All recipients must be eligible, approved and authorized; room-wide sharing requires the full approved room roster to be authorized. Relevant material may be sent to the configured Private Venice route for inference and necessary verification. No public publication or model training is authorized. Private transcripts, unrelated personal conversations, sensitive information and external archives are excluded. Natural confidentiality instructions override default sharing; ambiguous works remain in their original scope pending clarification. Participants may restrict access, correct or delete material, or withdraw authorization. Earlier works retain their existing permissions unless released by an authorized contributor.
+
+**Implementation and authorization:** Keep all existing enrollment, account approvals, memory preferences and consent records intact. Reuse documented affirmative authorization that already covers this scope. Where prior authorization is narrower, obtain a one-time affirmative authorization of the expanded scope before enabling it for that participant; do not require reenrollment or administrator reapproval. Declining leaves existing authorized functionality intact. No repeated archive, project, revision or recipient confirmation is needed within the established standing scope. Future improvements within the authorized purposes, audience and protections do not require routine renewal. Material expansion does require authorization. Publish and disclose management and withdrawal controls before activation. Do not treat a policy update, an operator preference, or absence of objection as affirmative participant authorization. Preserve existing adult eligibility requirements and provider safeguards. Keep historical notices and consent revisions for accurate records.
+
+## Historical operator-review drafts (not the current operative notice)
+
 Operator review copy. Fill in the public contact and effective date before publishing. Publish the privacy notice and pilot terms at stable HTTPS URLs, put the privacy link in the Discord Developer Portal, and configure the same URLs in the bot’s private settings. Increment the notice revision and collect fresh consent after a material change.
 
 ## Privacy notice draft
