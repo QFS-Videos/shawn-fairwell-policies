@@ -4,7 +4,7 @@ title: Pilot Terms of Service
 
 # Shawn Fairwell — Pilot Terms of Service
 
-**Revised December 10, 2026.** This notice describes the standing creative collaboration arrangement for activation when the feature is enabled and the relevant participants have authorized its scope. Existing enrollment and previously granted permissions remain in effect within their original scope. Publication alone does not expand prior authorization.
+**Revised December 10, 2026.** This notice describes the optional standing community and multimedia scope, with planned features identified separately. Existing enrollment and previously granted permissions remain in effect within their original scope. Publication alone does not expand prior authorization.
 
 **Operator and notice contact** — Shawn Fairwell Project — operated by Strat. Contact: [contest@failed-successfully.com](mailto:contest@failed-successfully.com).
 
@@ -14,7 +14,7 @@ By affirmatively accepting the applicable notice, you accept the corresponding t
 
 The pilot may automatically keep selected nonsensitive conversation memories in their original DM or room scope. You can turn automatic saving off and view, correct, or delete notes as described in the privacy policy. Archive imports and transfers outside an authorized sharing arrangement require separate approval. Conversation can inform Shawn’s fictional character development within its scope. His fictional daily-life calendar uses Northern California time and no participant data.
 
-If optional sharing between DMs is offered, you can give one standing confirmation for the limited scope described in the privacy policy. Both accounts must opt in. Shawn may reference eligible new nonsensitive notes in relevant DMs with opted-in participants. Older or separately saved private notes still require exact authorization for the wording and recipient. Existing archive, sensitive-information and room-sharing protections apply. You can keep a topic private or revoke access at any time. Your existing enrollment and text processing continue if you leave optional sharing off. Voice and image processing are outside this text release.
+If optional sharing between DMs is offered, you can give one standing confirmation for the limited scope described in the privacy policy. Both accounts must opt in. Shawn may reference eligible new nonsensitive notes in relevant DMs with opted-in participants. Older or separately saved private notes still require exact authorization for the wording and recipient. Existing archive, sensitive-information and room-sharing protections apply. You can keep a topic private or revoke access at any time. Your existing enrollment and text processing continue if you leave optional sharing off.
 
 ## Standing creative collaboration
 
@@ -35,3 +35,19 @@ To the extent permitted by law, Venice and its affiliates are not responsible fo
 Additional authorization is required for material changes outside the authorized processing scope, such as expanding the audience or changing processing purposes. Adjustments to reply frequency, timing, personality, creative memory, revision handling, collaboration or selection of eligible context within the authorized scope do not require a new confirmation or reenrollment. Equivalent model or hosting changes within the same disclosed purposes, audiences and protections may use existing authorization.
 
 [Privacy Policy](privacy.html) · [Back to home](index.html)
+
+## Optional image review and visual collaboration
+
+If the operator enables visuals, Shawn offers a private Discord notice. Selecting **I agree** expressly directs Shawn to fetch and process your eligible still images for the review, short-term follow-up, authorized creative archiving and collaboration described in the Privacy Policy. It permits submission of relevant clean images and authorized text context to the configured Private Venice route for replies or necessary verification. **No thanks**, dismissal or silence leaves any additional permission ungranted. Account approval and earlier permissions continue either way. `!shawn permissions visual` opens the optional notice, and `!shawn permissions` provides the command fallback.
+
+Upload only material you have authority to process and, when requested, archive or share. Keep sensitive data, credentials, personal documents and private third-party images out of uploads. Respect project confidentiality, contributor instructions and the approved audience. Under the earlier visual permission, sharing beyond the source conversation requires the contributor’s explicit instruction. The standing choice below permits eligible collaborative visual sharing by default with the applicable authorized audience. The only eligible server channel is #shawn-chat, subject to its full approved roster authorizing the applicable activity.
+
+Image interpretation, comparisons and screenshot reading may be incomplete or wrong. Image review does not identify people or determine sensitive traits. You can restrict storage or sharing, delete bot-held copies or withdraw visual permission using the controls in the Privacy Policy. Voice, audio, video processing and image generation remain inactive and are described in the roadmap below.
+
+## Optional standing community and multimedia terms
+
+**I agree** on Shawn’s private Discord notice records your direction to process the kinds of material you submit, for the purposes and audiences described in the Privacy Policy. That includes authorized text conversations, automatic memory, complete creative-work storage and revisions, collaborative and visual review, temporary and persistent visual storage, and considering related approved past work. Clearly collaborative eligible text and visual submissions can be shared by default with the approved participants who opted in to the applicable use. Ordinary private chats, earlier private material, imports, personal images, sensitive information and unauthorized third-party material keep their restrictions. Respect contributor confidentiality and only submit material you have authority to use.
+
+The same choice covers the disclosed future purposes for image generation, audio and video review, optional voice synthesis and transcription, and optional proactive or scheduled messages. These features remain inactive until they are available under the disclosed provider and privacy safeguards. You choose whether to use voice features and whether to receive proactive or scheduled DMs. The app does not monitor calls or other channels. Changes to the model, hosting, character or context within the described protection, purpose and audience do not require another general agreement. Materially new processing requires authorization before it starts.
+
+**No thanks** leaves your earlier permissions, adult eligibility confirmation and account approval in place. Continuing a conversation does not record agreement. Shawn may interpret media or transcribe speech incorrectly. Keep uploads age-appropriate and avoid sensitive or unauthorized data. You can restrict storage or sharing, cancel scheduled activity when available, delete pilot-held copies and withdraw permissions as described in the Privacy Policy. Decisions apply to the authenticated account that made them.
