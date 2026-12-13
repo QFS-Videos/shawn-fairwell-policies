@@ -4,7 +4,7 @@ title: Pilot Terms of Service
 
 # Shawn Fairwell — Pilot Terms of Service
 
-**Revised December 10, 2026.** This notice describes the optional standing community and multimedia scope, with planned features identified separately. Existing enrollment and previously granted permissions remain in effect within their original scope. Publication alone does not expand prior authorization.
+**Revised December 12, 2026.** The update adds the separate optional ordinary conversation continuity supplement. This notice describes the optional standing community and multimedia scope, with planned features identified separately. Existing enrollment and previously granted permissions remain in effect within their original scope. Publication alone does not expand prior authorization.
 
 **Operator and notice contact** — Shawn Fairwell Project — operated by Strat. Contact: [contest@failed-successfully.com](mailto:contest@failed-successfully.com).
 
@@ -51,3 +51,9 @@ Image interpretation, comparisons and screenshot reading may be incomplete or wr
 The same choice covers the disclosed future purposes for image generation, audio and video review, optional voice synthesis and transcription, and optional proactive or scheduled messages. These features remain inactive until they are available under the disclosed provider and privacy safeguards. You choose whether to use voice features and whether to receive proactive or scheduled DMs. The app does not monitor calls or other channels. Changes to the model, hosting, character or context within the described protection, purpose and audience do not require another general agreement. Materially new processing requires authorization before it starts.
 
 **No thanks** leaves your earlier permissions, adult eligibility confirmation and account approval in place. Continuing a conversation does not record agreement. Shawn may interpret media or transcribe speech incorrectly. Keep uploads age-appropriate and avoid sensitive or unauthorized data. You can restrict storage or sharing, cancel scheduled activity when available, delete pilot-held copies and withdraw permissions as described in the Privacy Policy. Decisions apply to the authenticated account that made them.
+
+## Optional ordinary conversation continuity
+
+**Published December 12, 2026.**
+
+Selecting **I agree** on Shawn’s separate ordinary conversation continuity notice directs the app to use eligible new short excerpts from your conversations for the purposes, audience and retention described in the Privacy Policy. Respect confidentiality and keep sensitive or third-party details out of shared topics. **No thanks**, dismissal and silence leave the additional permission ungranted. Your enrollment, approvals and previous choices continue either way. You can pause sharing or revoke this permission at any time.

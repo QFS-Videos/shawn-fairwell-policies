@@ -28,6 +28,20 @@ This supplement supersedes the historical operator-review drafts below where the
 
 **Implementation and authorization:** Keep all existing enrollment, account approvals, memory preferences and consent records intact. Reuse documented affirmative authorization that already covers this scope. Where prior authorization is narrower, obtain a one-time affirmative authorization of the expanded scope before enabling it for that participant; do not require reenrollment or administrator reapproval. Declining leaves existing authorized functionality intact. No repeated archive, project, revision or recipient confirmation is needed within the established standing scope. Future improvements within the authorized purposes, audience and protections do not require routine renewal. Material expansion does require authorization. Publish and disclose management and withdrawal controls before activation. Do not treat a policy update, an operator preference, or absence of objection as affirmative participant authorization. Preserve existing adult eligibility requirements and provider safeguards. Keep historical notices and consent revisions for accurate records.
 
+## Optional ordinary conversation continuity supplement — December 12, 2026
+
+### Privacy Policy addition
+
+If you choose ordinary conversation continuity, Shawn can pick up a light topic in another authorized conversation. Examples include jokes, opinions, hobbies, suggestions and Shawn’s fictional activities. The app may select short excerpts of your own new messages and eligible Shawn replies. Relevant excerpts and their speaker labels may go to Private Venice for replies. The app uses Discord account and channel IDs locally for access checks and omits them from provider requests.
+
+Excerpts may be used in DMs with currently approved participants who also made this choice, and in the approved private #shawn-chat room only while its entire roster has authorized the feature. Relevant excerpts are available by default within that audience. Older messages, complete transcripts, confidential material, sensitive information and private third-party details are outside this choice. The source conversation retains its existing permissions. Excerpts expire with recent chat and are kept for at most seven days. They are outside the permanent notes and Creative Library archives.
+
+Say “keep this between us” to remove recent excerpts from sharing and pause new sharing from that conversation. Say “you can share new chat again” to resume sharing for new topics. Each pause in the approved room stays in place until the participant who set it resumes sharing. Deleting a source message removes its excerpt from future use. Use `!shawn permissions off continuity` in a DM to revoke the choice. Replies already delivered in Discord are managed in Discord.
+
+### Terms of Service addition
+
+Selecting **I agree** on Shawn’s separate ordinary conversation continuity notice directs the app to use eligible new short excerpts from your conversations for the purposes, audience and retention described in the Privacy Policy. Respect confidentiality and keep sensitive or third-party details out of shared topics. **No thanks**, dismissal and silence leave the additional permission ungranted. Your enrollment, approvals and previous choices continue either way. You can pause sharing or revoke this permission at any time.
+
 ## Historical operator-review drafts (not the current operative notice)
 
 Operator review copy. Fill in the public contact and effective date before publishing. Publish the privacy notice and pilot terms at stable HTTPS URLs, put the privacy link in the Discord Developer Portal, and configure the same URLs in the bot’s private settings. Increment the notice revision and collect fresh consent after a material change.

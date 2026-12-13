@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Shawn Fairwell — Privacy Policy
 
-**Revised December 10, 2026.** This notice describes the optional standing community and multimedia scope, with planned features identified separately. Existing enrollment and previously granted permissions remain in effect within their original scope. Publication alone does not expand prior authorization.
+**Revised December 12, 2026.** The update adds the separate optional ordinary conversation continuity supplement. This notice describes the optional standing community and multimedia scope, with planned features identified separately. Existing enrollment and previously granted permissions remain in effect within their original scope. Publication alone does not expand prior authorization.
 
 **Operator and privacy contact** — Shawn Fairwell Project, operated by Strat. [contest@failed-successfully.com](mailto:contest@failed-successfully.com)
 
@@ -104,3 +104,13 @@ Existing inference uses the configured Private Venice route for relevant message
 Recent conversation history and future temporary audio, video, transcripts and generated outputs used for follow-up are retained for up to seven days by default, subject to earlier eviction. Retain complete creative material and its revisions only when eligible for the library and permitted by the participant’s choices. Authorized archives, project notes and feedback remain until deleted or removed under the applicable retention policy or when the pilot ends. Archive and import permissions are separate from ordinary conversation. Credentials, medical information, identifying documents and private third-party data should stay out of uploads. Account IDs and consent records are local routing and access records. Paid request logs contain metadata rather than private content. Older encrypted backups follow the applicable backup retention policy. Recovery respects current deletion, withdrawal and audience decisions.
 
 Use **I agree** or **No thanks** in Shawn’s private standing notice. Existing controls for automatic memory, creative sharing, correction, deletion and withdrawal continue. In a DM use **!shawn permissions off visual-storage** to stop keeping new images and clear your recent bot-held image copies, or **!shawn permissions off visual-sharing** to stop visual sharing while keeping image review. Say **“don’t save this image”** for a particular upload, or **“keep that image private”** to restrict a saved image. Use **!shawn image-forget ID** to delete a bot-held image. **!shawn permissions off standing** withdraws permissions granted only through the standing choice while leaving your independent earlier grants intact. You can ask the operator for help reviewing or changing preferences or exercising your data rights. **!shawn leave** withdraws from the pilot. Discord-hosted messages and already delivered copies are managed in Discord.
+
+## Optional ordinary conversation continuity
+
+**Published December 12, 2026.**
+
+If you choose ordinary conversation continuity, Shawn can pick up a light topic in another authorized conversation. Examples include jokes, opinions, hobbies, suggestions and Shawn’s fictional activities. The app may select short excerpts of your own new messages and eligible Shawn replies. Relevant excerpts and their speaker labels may go to Private Venice for replies. The app uses Discord account and channel IDs locally for access checks and omits them from provider requests.
+
+Excerpts may be used in DMs with currently approved participants who also made this choice, and in the approved private #shawn-chat room only while its entire roster has authorized the feature. Relevant excerpts are available by default within that audience. Older messages, complete transcripts, confidential material, sensitive information and private third-party details are outside this choice. The source conversation retains its existing permissions. Excerpts expire with recent chat and are kept for at most seven days. They are outside the permanent notes and Creative Library archives.
+
+Say “keep this between us” to remove recent excerpts from sharing and pause new sharing from that conversation. Say “you can share new chat again” to resume sharing for new topics. Each pause in the approved room stays in place until the participant who set it resumes sharing. Deleting a source message removes its excerpt from future use. Use `!shawn permissions off continuity` in a DM to revoke the choice. Replies already delivered in Discord are managed in Discord.
